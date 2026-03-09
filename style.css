@@ -1,0 +1,117 @@
+﻿body {
+    margin: 0;
+    font-family: 'Segoe UI',sans-serif;
+    background: linear-gradient(135deg,#ff9a9e,#fad0c4);
+    text-align: center;
+    color: white;
+    overflow-x: hidden;
+}
+
+.container {
+    padding: 40px 20px;
+}
+
+h1 {
+    font-size: 3rem;
+    animation: fadeIn 2s ease;
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+button {
+    padding: 15px 35px;
+    font-size: 18px;
+    border: none;
+    border-radius: 30px;
+    background: white;
+    color: #ff4b6e;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+    button:hover {
+        transform: scale(1.1);
+    }
+
+#letter {
+    display: none;
+    margin-top: 40px;
+    max-width: 650px;
+    margin-left: auto;
+    margin-right: auto;
+    background: rgba(255,255,255,0.2);
+    padding: 30px;
+    border-radius: 15px;
+    backdrop-filter: blur(6px);
+}
+
+.gallery {
+    margin-top: 20px;
+}
+
+    .gallery img {
+        width: 120px;
+        margin: 8px;
+        border-radius: 10px;
+    }
+
+/* floating hearts */
+
+.heart {
+    position: fixed;
+    bottom: -20px;
+    font-size: 20px;
+    animation: float 6s linear infinite;
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(-100vh);
+        opacity: 0;
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* small corner photo */
+
+#cornerPhoto {
+    position: fixed;
+    bottom: 15px;
+    right: 15px;
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    border: 3px solid white;
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+    object-fit: cover;
+}
+
+/* fireworks canvas */
+
+#fireworks {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
